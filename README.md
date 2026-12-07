@@ -44,11 +44,20 @@ return to the setup portal.
 
 ## Screenshots
 
-| | |
-| --- | --- |
-| ![List](screenshots/lvgl_list.png) | ![Detail](screenshots/lvgl_detail2.png) |
-| ![Cloud](screenshots/lvgl_cloud.png) | ![Wind](screenshots/lvgl_wind.png) |
-| ![Settings](screenshots/lvgl_settings.png) | ![Airport](screenshots/lvgl_airport.png) |
+<table>
+  <tr>
+    <td><img src="screenshots/lvgl_list.png" alt="Flight list" width="360"></td>
+    <td><img src="screenshots/lvgl_detail2.png" alt="Aircraft track" width="360"></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/lvgl_cloud.png" alt="Satellite cloud" width="360"></td>
+    <td><img src="screenshots/lvgl_wind.png" alt="Wind field" width="360"></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/lvgl_settings.png" alt="Settings" width="360"></td>
+    <td><img src="screenshots/lvgl_airport.png" alt="Airport METAR" width="360"></td>
+  </tr>
+</table>
 
 - [UI map — page flow](screenshots/ui-map-6page.png)
 - [Page transitions (GIF)](screenshots/ui-transitions.gif)
