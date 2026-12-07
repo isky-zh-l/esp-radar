@@ -1,0 +1,38 @@
+# ---- Local toolchain (optional drop-ins, never committed) ----
+tools/arduino-cli/
+tools/arduino15/
+tools/mingw/
+tools/python/
+tools/font-converter/
+tools/.runtime/
+
+# ---- Build output ----
+tools/build/
+firmware/**/build/
+*.o
+*.obj
+*.a
+*.elf
+*.bin
+*.hex
+*.map
+*.d
+
+# ---- Desktop preview output ----
+tools/lvgl-preview/.preview-build/
+screenshots/preview/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~

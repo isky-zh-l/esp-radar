@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<style>
+  html,body{margin:0;background:#05080a;}
+  svg{display:block;}
+  text{font-family:"Microsoft YaHei","Segoe UI",system-ui,sans-serif;dominant-baseline:middle;}
+</style>
+</head>
+<body>
+<svg width="1500" height="820" viewBox="0 0 1500 820" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#39d98a"/></marker>
+    <marker id="c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#7ee7ec"/></marker>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffb000"/></marker>
+    <marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#b18fd6"/></marker>
+  </defs>
+
+  <rect width="1500" height="820" fill="#05080a"/>
+  <text x="60" y="50" fill="#5f7f72" font-size="17" letter-spacing="3">RADAR-01 · UI MAP</text>
+  <text x="60" y="84" fill="#e8fff2" font-size="30">界面规划：六页与跳转</text>
+  <text x="60" y="116" fill="#6d8479" font-size="15">480×480 AMOLED ｜ 左右滑动切页 · 点按进入详情 ｜ 与 app.h 的 PAGE_* 一一对应</text>
+
+  <!-- 2 航班列表 -->
+  <g>
+    <rect x="90" y="170" width="230" height="160" rx="14" fill="#07110c" stroke="#39d98a" stroke-width="2"/>
+    <text x="114" y="204" fill="#e8fff2" font-size="25">航班列表</text>
+    <text x="114" y="232" fill="#2a6b4c" font-size="13">PAGE_LIST</text>
+    <text x="114" y="264" fill="#7da696" font-size="13">按距离排序 ｜ 选中高亮</text>
+    <text x="114" y="286" fill="#7da696" font-size="13">同一份场景数据</text>
+    <circle cx="282" cy="196" r="15" fill="#39d98a"/>
+    <text x="282" y="197" fill="#04120b" font-size="16" font-weight="700">2</text>
+  </g>
+
+  <!-- 1 雷达 -->
+  <g>
+    <rect x="366" y="170" width="230" height="160" rx="14" fill="#07110c" stroke="#39d98a" stroke-width="2"/>
+    <text x="390" y="204" fill="#e8fff2" font-size="25">雷达</text>
+    <text x="390" y="232" fill="#2a6b4c" font-size="13">PAGE_RADAR</text>
+    <text x="390" y="264" fill="#7da696" font-size="13">同心圆 25 km ｜ 扫描扇</text>
+    <text x="390" y="286" fill="#7da696" font-size="13">ADS-B · 15 s</text>
+    <circle cx="558" cy="196" r="15" fill="#39d98a"/>
+    <text x="558" y="197" fill="#04120b" font-size="16" font-weight="700">1</text>
+  </g>
+
+  <!-- 4 云图 -->
+  <g>
+    <rect x="642" y="170" width="230" height="160" rx="14" fill="#07121c" stroke="#7ee7ec" stroke-width="2"/>
+    <text x="666" y="204" fill="#e8fff2" font-size="25">卫星云图</text>
+    <text x="666" y="232" fill="#1f5f75" font-size="13">PAGE_CLOUD</text>
+    <text x="666" y="264" fill="#8ba7bd" font-size="13">JMA 红外 ｜ 五层矢量</text>
+    <text x="666" y="286" fill="#8ba7bd" font-size="13">120 nm 宽域航班 · 5 min</text>
+    <circle cx="834" cy="196" r="15" fill="#7ee7ec"/>
+    <text x="834" y="197" fill="#04141a" font-size="16" font-weight="700">4</text>
+  </g>
+
+  <!-- 5 风场 -->
+  <g>
+    <rect x="918" y="170" width="230" height="160" rx="14" fill="#07121c" stroke="#7ee7ec" stroke-width="2"/>
+    <text x="942" y="204" fill="#e8fff2" font-size="25">风场</text>
+    <text x="942" y="232" fill="#1f5f75" font-size="13">PAGE_WIND</text>
+    <text x="942" y="264" fill="#8ba7bd" font-size="13">16×16 风羽 + 短粒子</text>
+    <text x="942" y="286" fill="#8ba7bd" font-size="13">open-meteo · 10 min</text>
+    <circle cx="1110" cy="196" r="15" fill="#7ee7ec"/>
+    <text x="1110" y="197" fill="#04141a" font-size="16" font-weight="700">5</text>
+  </g>
+
+  <!-- 6 设置 -->
+  <g>
+    <rect x="1194" y="170" width="230" height="160" rx="14" fill="#0d0a14" stroke="#b18fd6" stroke-width="2"/>
+    <text x="1218" y="204" fill="#e8fff2" font-size="25">设置</text>
+    <text x="1218" y="232" fill="#5a4472" font-size="13">PAGE_SETTINGS</text>
+    <text x="1218" y="264" fill="#a48bb8" font-size="13">WiFi 扫描/配网 ｜ 数据源</text>
+    <text x="1218" y="286" fill="#a48bb8" font-size="13">量程 ｜ 亮度 ｜ 风粒子</text>
+    <circle cx="1386" cy="196" r="15" fill="#b18fd6"/>
+    <text x="1386" y="197" fill="#12060f" font-size="16" font-weight="700">6</text>
+  </g>
+
+  <!-- 3 详情 -->
+  <g>
+    <rect x="420" y="520" width="350" height="190" rx="14" fill="#07110c" stroke="#ffb000" stroke-width="2"/>
+    <text x="444" y="556" fill="#e8fff2" font-size="25">单机轨迹图与信息</text>
+    <text x="444" y="584" fill="#7a5a20" font-size="13">PAGE_DETAIL</text>
+    <text x="444" y="616" fill="#7da696" font-size="13">北向上航迹盘 ｜ 4 道环 + 12 辐射线</text>
+    <text x="444" y="638" fill="#7da696" font-size="13">±12° 5 分钟预测锥</text>
+    <text x="444" y="660" fill="#7da696" font-size="13">下滑看遥测与航班资料（MORE）</text>
+    <text x="444" y="682" fill="#7da696" font-size="13">track.h 5 分钟窗口 · ADSBDB / HexDB</text>
+    <circle cx="732" cy="546" r="15" fill="#ffb000"/>
+    <text x="732" y="547" fill="#1a1204" font-size="16" font-weight="700">3</text>
+  </g>
+
+  <!-- 滑动箭头（双向） -->
+  <!-- 2 ↔ 1 -->
+  <line x1="324" y1="250" x2="362" y2="250" stroke="#39d98a" stroke-width="2.5" marker-end="url(#g)"/>
+  <line x1="362" y1="264" x2="324" y2="264" stroke="#39d98a" stroke-width="2.5" marker-end="url(#g)"/>
+  <text x="343" y="228" fill="#5f8b74" font-size="12" text-anchor="middle">左滑</text>
+  <text x="343" y="288" fill="#5f8b74" font-size="12" text-anchor="middle">右滑</text>
+
+  <!-- 1 ↔ 4 -->
+  <line x1="600" y1="250" x2="638" y2="250" stroke="#39d98a" stroke-width="2.5" marker-end="url(#g)"/>
+  <line x1="638" y1="264" x2="600" y2="264" stroke="#39d98a" stroke-width="2.5" marker-end="url(#g)"/>
+  <text x="619" y="228" fill="#5f8b74" font-size="12" text-anchor="middle">左滑</text>
+  <text x="619" y="288" fill="#5f8b74" font-size="12" text-anchor="middle">右滑</text>
+
+  <!-- 4 ↔ 5 -->
+  <line x1="876" y1="250" x2="914" y2="250" stroke="#7ee7ec" stroke-width="2.5" marker-end="url(#c)"/>
+  <line x1="914" y1="264" x2="876" y2="264" stroke="#7ee7ec" stroke-width="2.5" marker-end="url(#c)"/>
+  <text x="895" y="228" fill="#5f8b9c" font-size="12" text-anchor="middle">左滑</text>
+  <text x="895" y="288" fill="#5f8b9c" font-size="12" text-anchor="middle">右滑</text>
+
+  <!-- 5 ↔ 6 -->
+  <line x1="1152" y1="250" x2="1190" y2="250" stroke="#b18fd6" stroke-width="2.5" marker-end="url(#m)"/>
+  <line x1="1190" y1="264" x2="1152" y2="264" stroke="#b18fd6" stroke-width="2.5" marker-end="url(#m)"/>
+  <text x="1171" y="228" fill="#7d6398" font-size="12" text-anchor="middle">左滑</text>
+  <text x="1171" y="288" fill="#7d6398" font-size="12" text-anchor="middle">右滑</text>
+
+  <!-- 1 → 3：点飞机 -->
+  <path d="M470 334 C 470 430, 500 470, 528 512" fill="none" stroke="#ffb000" stroke-width="2.5"
+        marker-end="url(#a)" stroke-dasharray="9 6"/>
+  <text x="452" y="420" fill="#a8823c" font-size="12" text-anchor="end">点飞机</text>
+
+  <!-- 2 ↔ 3：点航班 / 返回 -->
+  <path d="M170 334 C 210 420, 330 480, 414 540" fill="none" stroke="#39d98a" stroke-width="2.5"
+        marker-end="url(#g)"/>
+  <path d="M446 528 C 350 470, 240 410, 196 338" fill="none" stroke="#39d98a" stroke-width="2.5"
+        marker-end="url(#g)"/>
+  <text x="120" y="452" fill="#5f8b74" font-size="12">点航班 / ENTER</text>
+  <text x="120" y="474" fill="#5f8b74" font-size="12">BACK / 左滑</text>
+
+  <!-- 4 → 3：点飞机（云图） -->
+  <path d="M700 334 C 700 430, 720 462, 736 512" fill="none" stroke="#7ee7ec" stroke-width="2.5"
+        marker-end="url(#c)" stroke-dasharray="9 6"/>
+  <text x="690" y="356" fill="#5f8b9c" font-size="12" text-anchor="end">点飞机</text>
+
+  <!-- 图例 -->
+  <g>
+    <rect x="1130" y="520" width="330" height="190" rx="12" fill="#070d0b" stroke="#123028"/>
+    <text x="1152" y="548" fill="#9fb3aa" font-size="14">图例</text>
+
+    <line x1="1152" y1="578" x2="1200" y2="578" stroke="#39d98a" stroke-width="2.5" marker-end="url(#g)"/>
+    <text x="1212" y="578" fill="#7da696" font-size="13">滑动切页（双向 = 来回）</text>
+
+    <line x1="1152" y1="606" x2="1200" y2="606" stroke="#ffb000" stroke-width="2.5" marker-end="url(#a)"
+          stroke-dasharray="9 6"/>
+    <text x="1212" y="606" fill="#7da696" font-size="13">点按目标进入详情</text>
+
+    <line x1="1152" y1="634" x2="1200" y2="634" stroke="#b18fd6" stroke-width="2.5" marker-end="url(#m)"/>
+    <text x="1212" y="634" fill="#7da696" font-size="13">系统设置链路</text>
+
+    <text x="1152" y="666" fill="#5f7f72" font-size="12">串口：l / r 切页 · j k 选择 · e 进入 · b 返回</text>
+    <text x="1152" y="688" fill="#5f7f72" font-size="12">设置页改动即时生效并写 NVS</text>
+  </g>
+</svg>
+</body>
+</html>
